@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puzzle Quest 30 - Anime &amp; Toon Adventure</title>
+  <link rel="stylesheet" href="css/splash.css" />
+</head>
+<body>
+  <!-- Animated Energy & Lightning Canvas -->
+  <canvas id="splashBgCanvas" aria-hidden="true"></canvas>
+
+  <!-- Unified Sunburst & Lightning Atmosphere (Matches Character Card Style) -->
+  <div class="ambient-stage" aria-hidden="true">
+    <div class="sunburst-rays"></div>
+    <div class="ambient-orb orb-cyan"></div>
+    <div class="ambient-orb orb-gold"></div>
+    <div class="ambient-orb orb-teal"></div>
+    <div class="diag-stripes"></div>
+    <div class="storm-flash"></div>
+  </div>
+
+  <!-- Smooth Electric Iris & Shockwave Opening Animation -->
+  <div class="opening-curtain" aria-hidden="true">
+    <div class="curtain-beam"></div>
+    <div class="curtain-ring ring-1"></div>
+    <div class="curtain-ring ring-2"></div>
+    <svg class="curtain-bolt" viewBox="0 0 80 140">
+      <path d="M48 4 L14 74 H40 L28 136 L68 62 H42 Z" />
+    </svg>
+  </div>
+
+  <!-- Crisp SVG Lightning Arcs -->
+  <div class="lightning-layer" aria-hidden="true">
+    <svg class="arc-bolt arc-left" viewBox="0 0 120 260">
+      <path d="M74 0 L34 106 H62 L38 192 L92 88 H60 Z" />
+    </svg>
+    <svg class="arc-bolt arc-right" viewBox="0 0 120 260">
+      <path d="M48 0 L84 98 H54 L76 204 L22 104 H52 Z" />
+    </svg>
+  </div>
+
+  <!-- Open Full-Viewport Layout (No Heavy Nested Boxes) -->
+  <div class="launcher-viewport">
+    <header class="launcher-topbar">
+      <div class="topbar-brand">
+        <span class="brand-dot"></span>
+        <span>PUZZLE QUEST 30 &bull; ARCADE EDITION</span>
+      </div>
+      <div class="topbar-meta">
+        <span>30 Stages</span>
+        <span>&bull;</span>
+        <span>3 Adventure Parts</span>
+        <span>&bull;</span>
+        <span>4&times; Move Challenge</span>
+      </div>
+    </header>
+
+    <main class="launcher-main">
+      <!-- Left: Open Floating Title & Orbiting Character Core -->
+      <section class="hero-arena" aria-label="Game Showcase">
+        <div class="title-block">
+          <span class="eyebrow-tag">&#9889; Anime &amp; Cartoon Network Worlds</span>
+          <h1 class="hero-title">
+            PUZZLE <span class="title-accent">QUEST 30</span>
+          </h1>
+          <p class="tagline">
+            Rebuild 30 iconic Anime &amp; Cartoon Network heroes piece by piece. Beat the 4&times; best-case move limit to light up the adventure road!
+          </p>
+        </div>
+
+        <!-- Open Floating Puzzle Core + Companion Portraits -->
+        <div class="core-stage">
+          <div class="orbit-track track-outer" aria-hidden="true"></div>
+          <div class="orbit-track track-inner" aria-hidden="true"></div>
+
+          <div class="float-hero hero-1" aria-hidden="true">
+            <img src="images/level-1.png" alt="" />
+          </div>
+          <div class="float-hero hero-2" aria-hidden="true">
+            <img src="images/level-3.png" alt="" />
+          </div>
+          <div class="float-hero hero-3" aria-hidden="true">
+            <img src="images/level-19.png" alt="" />
+          </div>
+          <div class="float-hero hero-4" aria-hidden="true">
+            <img src="images/level-20.png" alt="" />
+          </div>
+
+          <div class="showcase-wrap">
+            <div class="showcase-glow" aria-hidden="true"></div>
+            <div class="mini-puzzle" id="splashPreview" aria-hidden="true"></div>
+            <div class="showcase-chip" id="showcaseChip">Pikachu &bull; Lv. 1</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right: Single Sleek Glass Launch Console -->
+      <aside class="launch-glass" aria-label="Player Launch Console">
+        <div class="feature-pills" aria-label="Features">
+          <span>Sequential Unlock</span>
+          <span>1–3 Stars</span>
+          <span>3 Hints</span>
+        </div>
+
+        <!-- Smooth Progress Bar -->
+        <div class="loader-wrap" id="loaderWrap">
+          <div class="loading-meta">
+            <span id="loadingLabel">Charging character worlds...</span>
+            <span id="loadingPct">0%</span>
+          </div>
+          <div class="loading-bar" aria-hidden="true">
+            <div class="loading-fill" id="loadingFill"></div>
+          </div>
+        </div>
+
+        <!-- Player Login Form -->
+        <form class="login-form" id="loginForm" novalidate>
+          <div class="login-header" id="loginHeaderText">Enter Player Name to Start</div>
+
+          <div class="avatar-picker" id="avatarPicker" role="radiogroup" aria-label="Choose explorer character">
+            <button type="button" class="avatar-opt active" data-avatar="explorer" title="Explorer">🧭</button>
+            <button type="button" class="avatar-opt" data-avatar="trainer" title="Trainer">⚡</button>
+            <button type="button" class="avatar-opt" data-avatar="ninja" title="Ninja">🥷</button>
+            <button type="button" class="avatar-opt" data-avatar="hero" title="Hero">🚀</button>
+          </div>
+
+          <div class="input-row" id="nameInputRow">
+            <input
+              type="text"
+              id="playerNameInput"
+              placeholder="Your player name (e.g. Alex)"
+              maxlength="24"
+              autocomplete="nickname"
+              required
+            />
+          </div>
+
+          <div class="returning-banner hidden" id="returningBanner">
+            <div>
+              <span class="returning-hi">Welcome back,</span>
+              <strong id="returningName">Player</strong>
+            </div>
+            <button type="button" class="switch-user-btn" id="switchUserBtn">Change Name</button>
+          </div>
+
+          <p class="login-error hidden" id="loginError">Please enter your name to begin your quest.</p>
+
+          <div class="splash-actions">
+            <button type="submit" class="start-btn" id="startBtn">
+              <span>Enter Adventure Road</span>
+              <span class="btn-arrow">&rarr;</span>
+            </button>
+            <button type="button" class="quick-btn" id="quickPlayBtn">Quick Play Lv. 1</button>
+          </div>
+        </form>
+      </aside>
+    </main>
+  </div>
+
+  <script src="js/levels.js"></script>
+  <script src="js/splash.js"></script>
+</body>
+</html>

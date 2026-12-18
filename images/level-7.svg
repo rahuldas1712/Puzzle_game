@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="forestBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="55%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="sunbeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fef08a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#fb923c" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spiritFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="leafCape" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Emerald Forest -->
+  <rect width="600" height="600" fill="url(#forestBg)"/>
+
+  <!-- Ancient Tree Trunks -->
+  <g fill="#065f46" opacity="0.65">
+    <rect x="25" y="0" width="58" height="600"/>
+    <rect x="135" y="0" width="38" height="600"/>
+    <rect x="435" y="0" width="44" height="600"/>
+    <rect x="520" y="0" width="65" height="600"/>
+  </g>
+
+  <!-- Golden Sunbeams -->
+  <polygon points="150,0 265,0 440,600 260,600" fill="url(#sunbeam)"/>
+  <polygon points="330,0 420,0 590,540 460,540" fill="url(#sunbeam)"/>
+
+  <!-- Mossy Stone Shrine Lantern (Left) -->
+  <circle cx="112" cy="245" r="78" fill="url(#lanternGlow)"/>
+  <g transform="translate(72 200)">
+    <rect x="28" y="96" width="24" height="165" fill="#64748b" stroke="#0f172a" stroke-width="4"/>
+    <rect x="10" y="25" width="60" height="58" rx="8" fill="#475569" stroke="#0f172a" stroke-width="4"/>
+    <rect x="22" y="36" width="36" height="36" rx="6" fill="#fef08a"/>
+    <polygon points="0,28 40,0 80,28" fill="#475569" stroke="#0f172a" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Moss caps -->
+    <path d="M8 24 Q24 8 42 18 Q58 6 74 24" fill="#4ade80" stroke="#0f172a" stroke-width="3"/>
+  </g>
+
+  <!-- Hanging Paper Lantern (Top Right) -->
+  <circle cx="492" cy="145" r="75" fill="url(#lanternGlow)"/>
+  <line x1="492" y1="0" x2="492" y2="95" stroke="#0f172a" stroke-width="4"/>
+  <ellipse cx="492" cy="145" rx="34" ry="44" fill="#fb923c" stroke="#0f172a" stroke-width="4"/>
+  <ellipse cx="492" cy="145" rx="22" ry="34" fill="#fde047" opacity="0.7"/>
+  <rect x="476" y="96" width="32" height="10" rx="3" fill="#1e293b"/>
+  <rect x="476" y="186" width="32" height="10" rx="3" fill="#1e293b"/>
+
+  <!-- Mossy Forest Floor & Stones -->
+  <path d="M-10 470 Q150 435 300 465 T610 460 L610 610 L-10 610 Z" fill="#15803d" stroke="#0f172a" stroke-width="4"/>
+  <ellipse cx="300" cy="525" rx="165" ry="48" fill="#475569" stroke="#0f172a" stroke-width="4"/>
+  <path d="M165 502 Q215 478 270 498 Q330 476 410 500" fill="#4ade80" stroke="#0f172a" stroke-width="3"/>
+
+  <!-- Fluffy Spirit Tail -->
+  <path d="M225 450 Q145 430 148 355 Q152 300 198 320 Q222 335 215 390" fill="url(#spiritFur)" stroke="#0f172a" stroke-width="4.5"/>
+
+  <!-- Spirit Body & Leaf Cape -->
+  <ellipse cx="300" cy="408" rx="84" ry="92" fill="url(#spiritFur)" stroke="#0f172a" stroke-width="5"/>
+  <path d="M214 348 Q300 375 386 348 L402 435 Q350 455 300 430 Q250 455 198 435 Z" fill="url(#leafCape)" stroke="#0f172a" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Cute Paws -->
+  <ellipse cx="260" cy="495" rx="22" ry="14" fill="#e2e8f0" stroke="#0f172a" stroke-width="4"/>
+  <ellipse cx="340" cy="495" rx="22" ry="14" fill="#e2e8f0" stroke="#0f172a" stroke-width="4"/>
+
+  <!-- Antlers with Glowing Blossoms -->
+  <path d="M250 185 Q225 130 195 110 M228 148 Q208 152 192 142 M238 164 Q256 135 254 114" fill="none" stroke="#92400e" stroke-width="10" stroke-linecap="round"/>
+  <path d="M350 185 Q375 130 405 110 M372 148 Q392 152 408 142 M362 164 Q344 135 346 114" fill="none" stroke="#92400e" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="195" cy="110" r="11" fill="#f9a8d4" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="405" cy="110" r="11" fill="#f9a8d4" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="254" cy="114" r="9" fill="#fde047" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="346" cy="114" r="9" fill="#fde047" stroke="#0f172a" stroke-width="3"/>
+
+  <!-- Spirit Ears & Head -->
+  <polygon points="212,240 182,165 256,202" fill="url(#spiritFur)" stroke="#0f172a" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="388,240 418,165 344,202" fill="url(#spiritFur)" stroke="#0f172a" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="300" cy="268" rx="92" ry="80" fill="url(#spiritFur)" stroke="#0f172a" stroke-width="5"/>
+
+  <!-- Leaf Sprout on Forehead -->
+  <path d="M300 192 Q290 165 316 152 Q325 178 300 192 Z" fill="#4ade80" stroke="#0f172a" stroke-width="3.5"/>
+
+  <!-- Large Anime Golden Eyes -->
+  <ellipse cx="258" cy="265" rx="24" ry="26" fill="#0f172a"/>
+  <ellipse cx="258" cy="265" rx="18" ry="20" fill="#f59e0b"/>
+  <circle cx="258" cy="267" r="10" fill="#451a03"/>
+  <circle cx="266" cy="256" r="6" fill="#ffffff"/>
+  <circle cx="250" cy="274" r="3" fill="#ffffff"/>
+
+  <ellipse cx="342" cy="265" rx="24" ry="26" fill="#0f172a"/>
+  <ellipse cx="342" cy="265" rx="18" ry="20" fill="#f59e0b"/>
+  <circle cx="342" cy="267" r="10" fill="#451a03"/>
+  <circle cx="350" cy="256" r="6" fill="#ffffff"/>
+  <circle cx="334" cy="274" r="3" fill="#ffffff"/>
+
+  <!-- Blush & Gentle Smile -->
+  <ellipse cx="228" cy="292" rx="14" ry="7" fill="#fda4af" opacity="0.7"/>
+  <ellipse cx="372" cy="292" rx="14" ry="7" fill="#fda4af" opacity="0.7"/>
+  <polygon points="294,284 306,284 300,292" fill="#0f172a"/>
+  <path d="M286 298 Q293 308 300 298 Q307 308 314 298" fill="none" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Floating Fireflies -->
+  <g fill="#fef08a">
+    <circle cx="170" cy="145" r="5"/><circle cx="425" cy="230" r="6"/>
+    <circle cx="195" cy="360" r="4"/><circle cx="455" cy="395" r="5"/>
+    <circle cx="525" cy="310" r="4"/><circle cx="90" cy="430" r="5"/>
+  </g>
+</svg>

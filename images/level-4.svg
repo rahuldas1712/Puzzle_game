@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="spaceBg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#090d1f"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="planetGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+    <linearGradient id="moonGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Space -->
+  <rect width="600" height="600" fill="url(#spaceBg)"/>
+
+  <!-- Nebula Clouds -->
+  <ellipse cx="140" cy="170" rx="140" ry="70" fill="#7c3aed" opacity="0.22"/>
+  <ellipse cx="470" cy="240" rx="130" ry="80" fill="#06b6d4" opacity="0.18"/>
+
+  <!-- Stars -->
+  <g fill="#fef08a">
+    <circle cx="55" cy="60" r="4"/><circle cx="150" cy="45" r="3"/><circle cx="275" cy="70" r="5"/>
+    <circle cx="380" cy="45" r="3"/><circle cx="540" cy="70" r="4"/><circle cx="515" cy="180" r="3"/>
+    <circle cx="70" cy="260" r="3.5"/><circle cx="120" cy="360" r="4"/><circle cx="530" cy="355" r="4.5"/>
+    <path d="M200 120 L205 135 L220 140 L205 145 L200 160 L195 145 L180 140 L195 135 Z"/>
+    <path d="M445 75 L449 87 L461 91 L449 95 L445 107 L441 95 L429 91 L441 87 Z"/>
+  </g>
+
+  <!-- Ringed Planet (top-left) -->
+  <g transform="translate(105 118) rotate(-18)">
+    <circle cx="0" cy="0" r="46" fill="url(#planetGrad)" stroke="#0f172a" stroke-width="4"/>
+    <ellipse cx="0" cy="4" rx="82" ry="18" fill="none" stroke="#fde047" stroke-width="9"/>
+    <ellipse cx="0" cy="4" rx="82" ry="18" fill="none" stroke="#0f172a" stroke-width="3"/>
+  </g>
+
+  <!-- Retro Rocket (top-right) -->
+  <g transform="translate(495 105) rotate(32)">
+    <path d="M0 -42 C18 -15 20 20 14 40 L-14 40 C-20 20 -18 -15 0 -42 Z" fill="#f8fafc" stroke="#0f172a" stroke-width="4"/>
+    <path d="M0 -42 C10 -26 14 -12 15 -5 L-15 -5 C-14 -12 -10 -26 0 -42 Z" fill="#ef4444" stroke="#0f172a" stroke-width="3.5"/>
+    <circle cx="0" cy="10" r="9" fill="#38bdf8" stroke="#0f172a" stroke-width="3"/>
+    <polygon points="-14,22 -28,44 -12,40" fill="#ef4444" stroke="#0f172a" stroke-width="3"/>
+    <polygon points="14,22 28,44 12,40" fill="#ef4444" stroke="#0f172a" stroke-width="3"/>
+    <path d="M-8 40 L0 68 L8 40 Z" fill="url(#flame)"/>
+  </g>
+
+  <!-- Cratered Moon Surface -->
+  <path d="M-20 475 Q300 405 620 475 L620 620 L-20 620 Z" fill="url(#moonGrad)" stroke="#0f172a" stroke-width="5"/>
+  <ellipse cx="115" cy="515" rx="48" ry="18" fill="#4338ca" stroke="#0f172a" stroke-width="3.5"/>
+  <ellipse cx="485" cy="505" rx="56" ry="20" fill="#4338ca" stroke="#0f172a" stroke-width="3.5"/>
+  <ellipse cx="305" cy="548" rx="36" ry="13" fill="#4338ca" stroke="#0f172a" stroke-width="3.5"/>
+
+  <!-- Jetpack Flames -->
+  <path d="M210 385 Q195 450 220 480 Q242 448 232 385 Z" fill="url(#flame)"/>
+  <path d="M368 385 Q358 448 380 480 Q405 450 390 385 Z" fill="url(#flame)"/>
+
+  <!-- Red Jetpack Tanks -->
+  <rect x="195" y="295" width="44" height="96" rx="18" fill="#ef4444" stroke="#0f172a" stroke-width="5"/>
+  <rect x="361" y="295" width="44" height="96" rx="18" fill="#ef4444" stroke="#0f172a" stroke-width="5"/>
+
+  <!-- Robot Legs & Boots -->
+  <rect x="242" y="390" width="32" height="58" rx="10" fill="url(#metal)" stroke="#0f172a" stroke-width="5"/>
+  <rect x="326" y="390" width="32" height="58" rx="10" fill="url(#metal)" stroke="#0f172a" stroke-width="5"/>
+  <rect x="230" y="438" width="52" height="28" rx="12" fill="#ef4444" stroke="#0f172a" stroke-width="5"/>
+  <rect x="318" y="438" width="52" height="28" rx="12" fill="#ef4444" stroke="#0f172a" stroke-width="5"/>
+
+  <!-- Robot Torso -->
+  <rect x="220" y="275" width="160" height="126" rx="34" fill="url(#metal)" stroke="#0f172a" stroke-width="5"/>
+  <!-- Chest Energy Core & Badges -->
+  <rect x="248" y="302" width="104" height="62" rx="14" fill="#1e293b" stroke="#0f172a" stroke-width="4"/>
+  <circle cx="282" cy="333" r="18" fill="#22d3ee" stroke="#0f172a" stroke-width="3.5"/>
+  <circle cx="282" cy="333" r="8" fill="#ecfeff"/>
+  <rect x="312" y="317" width="26" height="8" rx="4" fill="#facc15"/>
+  <rect x="312" y="331" width="26" height="8" rx="4" fill="#4ade80"/>
+  <rect x="312" y="345" width="26" height="8" rx="4" fill="#fb7185"/>
+
+  <!-- Robot Arms -->
+  <path d="M220 302 Q165 280 154 235" fill="none" stroke="#94a3b8" stroke-width="24" stroke-linecap="round"/>
+  <path d="M220 302 Q165 280 154 235" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="150" cy="228" r="20" fill="#ef4444" stroke="#0f172a" stroke-width="4.5"/>
+
+  <path d="M380 302 Q435 322 446 362" fill="none" stroke="#94a3b8" stroke-width="24" stroke-linecap="round"/>
+  <path d="M380 302 Q435 322 446 362" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="448" cy="368" r="20" fill="#ef4444" stroke="#0f172a" stroke-width="4.5"/>
+
+  <!-- Antennae -->
+  <line x1="300" y1="142" x2="300" y2="96" stroke="#0f172a" stroke-width="6"/>
+  <circle cx="300" cy="86" r="14" fill="#22d3ee" stroke="#0f172a" stroke-width="4"/>
+  <circle cx="295" cy="81" r="4" fill="#ffffff"/>
+
+  <!-- Robot Head -->
+  <rect x="206" y="138" width="188" height="132" rx="52" fill="url(#metal)" stroke="#0f172a" stroke-width="5"/>
+  <!-- Ear Pods -->
+  <rect x="184" y="182" width="24" height="48" rx="10" fill="#ef4444" stroke="#0f172a" stroke-width="4"/>
+  <rect x="392" y="182" width="24" height="48" rx="10" fill="#ef4444" stroke="#0f172a" stroke-width="4"/>
+  <!-- Visor Screen -->
+  <rect x="228" y="164" width="144" height="82" rx="28" fill="#0f172a" stroke="#38bdf8" stroke-width="4"/>
+  <!-- Happy Glowing Eyes & Smile -->
+  <circle cx="270" cy="200" r="16" fill="#22d3ee"/>
+  <circle cx="275" cy="194" r="5" fill="#ffffff"/>
+  <circle cx="330" cy="200" r="16" fill="#22d3ee"/>
+  <circle cx="335" cy="194" r="5" fill="#ffffff"/>
+  <path d="M282 224 Q300 238 318 224" fill="none" stroke="#22d3ee" stroke-width="5" stroke-linecap="round"/>
+</svg>

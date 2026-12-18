@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="sunsetSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="45%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="dragonScale" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="wingMembrane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Golden Sunset Sky -->
+  <rect width="600" height="600" fill="url(#sunsetSky)"/>
+  <circle cx="485" cy="125" r="58" fill="#fef08a" opacity="0.85"/>
+
+  <!-- Floating Fantasy Islands & Waterfalls -->
+  <g stroke="#0f172a" stroke-width="3.5">
+    <path d="M35 165 Q95 130 155 165 L125 225 L65 225 Z" fill="#78350f"/>
+    <path d="M30 165 Q95 135 160 165 Z" fill="#22c55e"/>
+    <rect x="88" y="165" width="18" height="125" fill="#38bdf8" stroke="none"/>
+
+    <path d="M445 455 Q515 420 580 455 L545 520 L480 520 Z" fill="#78350f"/>
+    <path d="M440 455 Q515 425 585 455 Z" fill="#22c55e"/>
+  </g>
+
+  <!-- Soft Sunset Clouds -->
+  <g fill="#fff7ed" opacity="0.9">
+    <ellipse cx="135" cy="520" rx="115" ry="38"/>
+    <ellipse cx="345" cy="545" rx="145" ry="42"/>
+    <ellipse cx="520" cy="285" rx="85" ry="26"/>
+  </g>
+
+  <!-- Dragon Giant Wing (Back) -->
+  <path d="M270 300 Q155 120 45 195 Q115 255 105 320 Q180 305 245 340 Z" fill="url(#wingMembrane)" stroke="#0f172a" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Dragon Wing (Right) -->
+  <path d="M355 285 Q465 130 560 205 Q495 265 505 335 Q435 310 365 340 Z" fill="url(#wingMembrane)" stroke="#0f172a" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Dragon Curved Tail -->
+  <path d="M210 425 Q95 455 75 375 Q95 345 125 365 Q125 415 210 400" fill="url(#dragonScale)" stroke="#0f172a" stroke-width="5"/>
+
+  <!-- Young Adventurer Rider (Anime-Cartoon Hero) -->
+  <g transform="translate(230 140)">
+    <!-- Flowing Scarf -->
+    <path d="M30 85 Q-25 65 -55 95 Q-15 110 35 100 Z" fill="#ef4444" stroke="#0f172a" stroke-width="4"/>
+    <!-- Sky-blue Tunic -->
+    <path d="M28 82 L88 82 L98 158 L18 158 Z" fill="#0284c7" stroke="#0f172a" stroke-width="4.5"/>
+    <!-- Hair & Head -->
+    <circle cx="58" cy="50" r="36" fill="#fde68a" stroke="#0f172a" stroke-width="4.5"/>
+    <path d="M18 46 Q25 5 64 8 Q102 12 98 48 Q82 28 58 32 Q38 24 18 46 Z" fill="#9a3412" stroke="#0f172a" stroke-width="4"/>
+    <!-- Eyes & Joyful Smile -->
+    <circle cx="46" cy="52" r="5" fill="#0f172a"/>
+    <circle cx="72" cy="52" r="5" fill="#0f172a"/>
+    <path d="M48 68 Q58 78 70 68" fill="none" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Raised Fist -->
+    <path d="M88 94 L122 52" stroke="#0284c7" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="124" cy="48" r="12" fill="#fde68a" stroke="#0f172a" stroke-width="3.5"/>
+  </g>
+
+  <!-- Dragon Body & Golden Belly -->
+  <ellipse cx="300" cy="395" rx="110" ry="86" fill="url(#dragonScale)" stroke="#0f172a" stroke-width="5"/>
+  <ellipse cx="315" cy="422" rx="76" ry="52" fill="#fde047" stroke="#0f172a" stroke-width="4"/>
+
+  <!-- Dragon Neck & Friendly Head -->
+  <path d="M350 345 Q405 305 425 255 Q460 275 435 355 Z" fill="url(#dragonScale)" stroke="#0f172a" stroke-width="5"/>
+  <!-- Dragon Horns -->
+  <path d="M385 225 Q365 182 342 188" fill="none" stroke="#fbbf24" stroke-width="11" stroke-linecap="round"/>
+  <path d="M425 220 Q435 178 455 185" fill="none" stroke="#fbbf24" stroke-width="11" stroke-linecap="round"/>
+  <!-- Dragon Head -->
+  <ellipse cx="428" cy="258" rx="64" ry="48" fill="url(#dragonScale)" stroke="#0f172a" stroke-width="5"/>
+  <ellipse cx="468" cy="268" rx="34" ry="26" fill="#6ee7b7" stroke="#0f172a" stroke-width="4"/>
+  <!-- Dragon Eye & Grin -->
+  <circle cx="426" cy="244" r="14" fill="#ffffff" stroke="#0f172a" stroke-width="3.5"/>
+  <circle cx="430" cy="244" r="7" fill="#0f172a"/>
+  <circle cx="433" cy="240" r="3" fill="#ffffff"/>
+  <path d="M442 280 Q472 292 492 274" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Dragon Claws -->
+  <ellipse cx="240" cy="472" rx="28" ry="18" fill="#10b981" stroke="#0f172a" stroke-width="4"/>
+  <ellipse cx="365" cy="472" rx="28" ry="18" fill="#10b981" stroke="#0f172a" stroke-width="4"/>
+</svg>

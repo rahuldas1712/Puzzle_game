@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puzzle Quest 30 - Adventure World</title>
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+  <canvas id="homeCelebrateCanvas" aria-hidden="true"></canvas>
+
+  <!-- =====================================================================
+       FIXED TOP GAME HUD (Always Pinned While Map Scrolls)
+       ===================================================================== -->
+  <div class="fixed-hud">
+    <header class="site-header">
+      <div class="hud-container header-content">
+        <a href="home.html" class="logo">
+          <span class="logo-badge">PQ</span>
+          <span class="logo-text">
+            <span class="logo-main">PUZZLE QUEST <strong>30</strong></span>
+            <small class="logo-sub">Adventure Saga Map</small>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="splash.html">Splash</a>
+          <a href="home.html" class="active">World Map</a>
+          <a href="game.html?level=1" id="navPlayLink" class="nav-play-pill">Play Lv. 1</a>
+        </nav>
+
+        <div class="header-actions">
+          <span class="rank-pill" id="playerRankBadge">🌱 Meadow Scout</span>
+          <div class="player-profile" id="playerProfilePill" title="Current Explorer Profile">
+            <span class="avatar-circle" id="headerAvatarIcon" aria-hidden="true">🧭</span>
+            <div class="profile-meta">
+              <span class="profile-name" id="headerPlayerName">Explorer</span>
+              <span class="profile-stats" id="progressSummaryText">Lv. 1 &bull; 0/30 &bull; 0 &#9733;</span>
+            </div>
+            <button type="button" class="icon-btn" id="editProfileBtn" title="Switch or edit player name">&#9998;</button>
+          </div>
+          <button type="button" class="reset-progress-btn" id="resetProgressBtn" title="Reset all level progress">Reset</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Fixed Reached-Level Status, Stars & Chapter Jump Bar -->
+    <section class="status-strip" id="statusBanner" aria-label="Current Progress and Controls">
+      <div class="hud-container status-strip-inner">
+        <div class="reached-group">
+          <div class="reached-thumb">
+            <img src="images/level-1.png" alt="Current stage preview" id="nextStageImg" />
+          </div>
+
+          <div class="reached-info">
+            <div class="reached-top-row">
+              <span class="status-kicker" id="zoneKicker">Part 1 &bull; Sunny Meadow</span>
+              <span class="progress-count" id="roadProgressLabel">0 / 30 Cleared</span>
+            </div>
+            <h1 id="milestoneHeadline">Explorer &bull; Reached Level 1</h1>
+            <p id="milestoneSubtext" class="sr-subtext">Complete Part 1 to unlock the next map!</p>
+            <div class="road-progress-bar">
+              <div class="road-progress-fill" id="roadProgressFill"></div>
+            </div>
+          </div>
+
+          <a href="game.html?level=1" class="play-btn" id="heroPlayBtn">Play Lv. 1 &rarr;</a>
+        </div>
+
+        <div class="map-controls-group">
+          <div class="zone-tabs" aria-label="Jump to Chapter">
+            <button type="button" class="zone-tab active" data-target-level="1">🌿 Part 1 (1–10)</button>
+            <button type="button" class="zone-tab" data-target-level="11">🌉 Part 2 (11–20)</button>
+            <button type="button" class="zone-tab" data-target-level="21">🏔️ Part 3 (21–30)</button>
+          </div>
+          <div class="actor-btns">
+            <button type="button" class="locate-btn" id="locateExplorerBtn">🧭 Find Me</button>
+            <button type="button" class="run-demo-btn" id="runDemoBtn" title="Watch character run along the road">🏃 Run Road</button>
+            <button type="button" class="stats-btn" id="openStatsBtn" title="View Adventure Stats">🏆 Stats</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- =====================================================================
+       SCROLLABLE FULL-WIDTH 3-PART ILLUSTRATED SAGA MAP
+       ===================================================================== -->
+  <main class="map-scroll-area" id="mapScrollArea" aria-label="Scrollable 30-Level Adventure Map">
+    <div class="road-wrapper">
+      <div class="road-stage" id="roadStage">
+        <!-- Chapter Terrain Backdrops -->
+        <div class="world-biomes" id="worldBiomes" aria-hidden="true"></div>
+
+        <!-- Full-Width Realistic Scenery (Houses, Windmill, River, Bridge, Snowman, Cabin, Castle, Animals) -->
+        <div class="road-scenery" id="roadScenery" aria-hidden="true"></div>
+
+        <!-- Winding Illustrated Road Path -->
+        <svg class="road-svg" id="roadSvg" aria-hidden="true"></svg>
+
+        <!-- Chapter Dotted Gates & Banners (Above Road z-index!) -->
+        <div class="road-zones" id="roadZones"></div>
+
+        <!-- 30 Star-Crowned Level Tiles + Interactive Treasure Chests -->
+        <div class="road-nodes" id="roadNodes"></div>
+
+        <!-- Animated Running Cartoon Explorer Character -->
+        <div class="explorer-actor" id="explorerActor" aria-live="polite">
+          <div class="explorer-nametag" id="explorerNameTag">Explorer &bull; Lv. 1</div>
+          <div class="run-dust" aria-hidden="true"></div>
+          <div class="explorer-sprite" id="explorerSprite" aria-hidden="true">
+            <svg viewBox="0 0 64 78" width="56" height="68">
+              <ellipse cx="32" cy="73" rx="16" ry="4.5" fill="rgba(0,0,0,0.28)" />
+              <rect x="16" y="31" width="32" height="22" rx="8" fill="#0f766e" stroke="#1e293b" stroke-width="2.5" />
+              <g class="leg-left">
+                <rect x="21" y="51" width="9" height="17" rx="4" fill="#1e293b" stroke="#0f172a" stroke-width="2" />
+                <ellipse cx="25.5" cy="69" rx="6" ry="3.5" fill="#f59e0b" stroke="#0f172a" stroke-width="2" />
+              </g>
+              <g class="leg-right">
+                <rect x="34" y="51" width="9" height="17" rx="4" fill="#1e293b" stroke="#0f172a" stroke-width="2" />
+                <ellipse cx="38.5" cy="69" rx="6" ry="3.5" fill="#f59e0b" stroke="#0f172a" stroke-width="2" />
+              </g>
+              <rect x="19" y="30" width="26" height="24" rx="9" fill="#2dd4bf" stroke="#0f172a" stroke-width="2.5" />
+              <path d="M27 31 L32 42 L37 31" fill="#facc15" />
+              <rect class="arm-left" x="11" y="32" width="8" height="16" rx="4" fill="#38bdf8" stroke="#0f172a" stroke-width="2" />
+              <rect class="arm-right" x="45" y="32" width="8" height="16" rx="4" fill="#38bdf8" stroke="#0f172a" stroke-width="2" />
+              <circle cx="32" cy="18" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="2.5" />
+              <path d="M18 16 C18 7, 46 7, 46 16 Z" fill="#ef4444" stroke="#0f172a" stroke-width="2.5" />
+              <rect x="26" y="13" width="24" height="4.5" rx="2" fill="#dc2626" stroke="#0f172a" stroke-width="2" />
+              <circle cx="27" cy="20" r="2" fill="#0f172a" />
+              <circle cx="37" cy="20" r="2" fill="#0f172a" />
+              <path d="M28 25 Q32 28 36 25" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Toast Banner -->
+  <div class="road-toast hidden" id="roadToast" role="status" aria-live="polite"></div>
+
+  <!-- Adventure Stats / Treasure Chest Reward Modal -->
+  <div class="modal-backdrop hidden" id="statsModal" role="dialog" aria-modal="true" aria-labelledby="statsModalTitle">
+    <div class="modal-card stats-modal-card">
+      <div class="stats-modal-icon" id="statsModalIcon">🏆</div>
+      <h2 id="statsModalTitle">Adventure Progress</h2>
+      <p id="statsModalSubtitle">Your journey across the 3 puzzle chapters.</p>
+
+      <div class="stats-summary-grid">
+        <div class="summary-cell">
+          <span>Stages Cleared</span>
+          <strong id="statModalSolved">0 / 30</strong>
+        </div>
+        <div class="summary-cell">
+          <span>Stars Earned</span>
+          <strong id="statModalStars">0 / 90 &#9733;</strong>
+        </div>
+        <div class="summary-cell">
+          <span>Explorer Rank</span>
+          <strong id="statModalRank">Meadow Scout</strong>
+        </div>
+        <div class="summary-cell">
+          <span>Active Chapter</span>
+          <strong id="statModalChapter">Part 1</strong>
+        </div>
+      </div>
+
+      <div class="chapter-checklist" id="chapterChecklist"></div>
+
+      <button type="button" class="play-btn" id="closeStatsModalBtn">Back to Map</button>
+    </div>
+  </div>
+
+  <!-- Player Login / Profile Edit Modal -->
+  <div class="modal-backdrop hidden" id="profileModal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+    <form class="modal-card" id="profileModalForm" novalidate>
+      <h2 id="profileModalTitle">Explorer Login</h2>
+      <p>Enter your name so the adventure road tracks your progress and milestones.</p>
+
+      <div class="modal-avatars" id="modalAvatarPicker">
+        <button type="button" class="m-avatar active" data-avatar="explorer">🧭</button>
+        <button type="button" class="m-avatar" data-avatar="trainer">⚡</button>
+        <button type="button" class="m-avatar" data-avatar="ninja">🥷</button>
+        <button type="button" class="m-avatar" data-avatar="hero">🚀</button>
+      </div>
+
+      <input type="text" id="modalNameInput" placeholder="Enter your player name" maxlength="24" required />
+      <p class="modal-error hidden" id="modalError">Please enter a player name.</p>
+
+      <div class="modal-actions">
+        <button type="button" class="modal-cancel hidden" id="modalCancelBtn">Cancel</button>
+        <button type="submit" class="play-btn">Save &amp; Continue</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="js/levels.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

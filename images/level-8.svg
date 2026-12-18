@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="duskSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="55%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="foxFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="trench" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7c28d"/>
+      <stop offset="100%" stop-color="#b68952"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dusk City Sky -->
+  <rect width="600" height="600" fill="url(#duskSky)"/>
+  <circle cx="490" cy="85" r="36" fill="#fef3c7"/>
+
+  <!-- Cozy Brick Shopfronts -->
+  <rect x="0" y="160" width="175" height="270" fill="#7c2d12" stroke="#0f172a" stroke-width="4"/>
+  <rect x="28" y="210" width="95" height="125" rx="6" fill="#fde047" stroke="#0f172a" stroke-width="4"/>
+  <line x1="75" y1="210" x2="75" y2="335" stroke="#0f172a" stroke-width="4"/>
+  <line x1="28" y1="272" x2="123" y2="272" stroke="#0f172a" stroke-width="4"/>
+
+  <rect x="425" y="140" width="175" height="290" fill="#334155" stroke="#0f172a" stroke-width="4"/>
+  <rect x="465" y="195" width="95" height="125" rx="6" fill="#fde047" stroke="#0f172a" stroke-width="4"/>
+  <line x1="512" y1="195" x2="512" y2="320" stroke="#0f172a" stroke-width="4"/>
+
+  <!-- Vintage Streetlamp (Left) -->
+  <circle cx="145" cy="145" r="85" fill="url(#lampGlow)"/>
+  <rect x="139" y="165" width="12" height="275" fill="#0f172a"/>
+  <polygon points="122,165 168,165 158,125 132,125" fill="#fef08a" stroke="#0f172a" stroke-width="4"/>
+  <polygon points="116,125 174,125 145,102" fill="#0f172a"/>
+
+  <!-- Cobblestone Street -->
+  <rect x="0" y="425" width="600" height="175" fill="#475569" stroke="#0f172a" stroke-width="4"/>
+  <g fill="#64748b" stroke="#334155" stroke-width="2">
+    <ellipse cx="75" cy="470" rx="34" ry="12"/><ellipse cx="165" cy="490" rx="38" ry="13"/>
+    <ellipse cx="440" cy="475" rx="36" ry="12"/><ellipse cx="525" cy="510" rx="40" ry="14"/>
+    <ellipse cx="115" cy="550" rx="42" ry="14"/><ellipse cx="475" cy="560" rx="44" ry="14"/>
+  </g>
+
+  <!-- Glowing Mystery Footprints -->
+  <g fill="#22d3ee" opacity="0.9">
+    <ellipse cx="445" cy="532" rx="14" ry="9"/><circle cx="430" cy="520" r="4"/><circle cx="442" cy="516" r="4"/><circle cx="454" cy="518" r="4"/>
+    <ellipse cx="520" cy="465" rx="12" ry="8"/><circle cx="508" cy="454" r="3.5"/><circle cx="518" cy="451" r="3.5"/><circle cx="528" cy="453" r="3.5"/>
+  </g>
+
+  <!-- Bushy Fox Tail -->
+  <path d="M225 460 Q115 445 105 360 Q105 310 158 328 Q188 345 190 405" fill="url(#foxFur)" stroke="#0f172a" stroke-width="5"/>
+  <path d="M105 360 Q105 310 158 328 Q145 358 122 365 Z" fill="#fff7ed" stroke="#0f172a" stroke-width="3.5"/>
+
+  <!-- Fox Detective Trench Coat -->
+  <path d="M220 335 Q300 315 380 335 L412 535 Q300 555 188 535 Z" fill="url(#trench)" stroke="#0f172a" stroke-width="5"/>
+  <!-- Red Tie & Shirt -->
+  <polygon points="276,332 324,332 300,395" fill="#ffffff" stroke="#0f172a" stroke-width="3.5"/>
+  <polygon points="292,340 308,340 312,388 300,404 288,388" fill="#dc2626" stroke="#0f172a" stroke-width="3"/>
+  <!-- Coat Lapels & Belt -->
+  <polygon points="242,334 276,334 290,410 250,390" fill="#d4a36a" stroke="#0f172a" stroke-width="4"/>
+  <polygon points="358,334 324,334 310,410 350,390" fill="#d4a36a" stroke="#0f172a" stroke-width="4"/>
+  <rect x="200" y="440" width="200" height="22" rx="4" fill="#92400e" stroke="#0f172a" stroke-width="4"/>
+  <rect x="282" y="436" width="36" height="30" rx="4" fill="#fbbf24" stroke="#0f172a" stroke-width="3.5"/>
+
+  <!-- Left Arm & Magnifying Glass -->
+  <path d="M380 355 Q435 380 422 426" fill="none" stroke="#b68952" stroke-width="34" stroke-linecap="round"/>
+  <path d="M380 355 Q435 380 422 426" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="418" cy="432" r="20" fill="#fb923c" stroke="#0f172a" stroke-width="4"/>
+  <g transform="translate(362 340) rotate(-32)">
+    <rect x="-6" y="42" width="12" height="58" rx="5" fill="#78350f" stroke="#0f172a" stroke-width="3.5"/>
+    <circle cx="0" cy="0" r="42" fill="#bae6fd" fill-opacity="0.55" stroke="#fbbf24" stroke-width="9"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#0f172a" stroke-width="4"/>
+    <path d="M-20 -18 Q-5 -28 12 -20" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Fox Ears & Head -->
+  <polygon points="212,216 205,126 270,185" fill="url(#foxFur)" stroke="#0f172a" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="218,200 214,146 258,185" fill="#1e293b"/>
+  <polygon points="388,216 395,126 330,185" fill="url(#foxFur)" stroke="#0f172a" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="382,200 386,146 342,185" fill="#1e293b"/>
+
+  <!-- Fox Face -->
+  <path d="M202 252 Q212 185 300 185 Q388 185 398 252 Q408 310 300 338 Q192 310 202 252 Z" fill="url(#foxFur)" stroke="#0f172a" stroke-width="5"/>
+  <!-- White Fox Cheeks -->
+  <path d="M204 265 Q245 268 300 300 Q355 268 396 265 Q395 316 300 338 Q205 316 204 265 Z" fill="#fff7ed" stroke="#0f172a" stroke-width="4"/>
+
+  <!-- Clever Eyes -->
+  <ellipse cx="262" cy="248" rx="18" ry="20" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+  <circle cx="266" cy="249" r="9" fill="#0f172a"/>
+  <circle cx="270" cy="243" r="3.5" fill="#ffffff"/>
+
+  <ellipse cx="338" cy="248" rx="18" ry="20" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+  <circle cx="342" cy="249" r="9" fill="#0f172a"/>
+  <circle cx="346" cy="243" r="3.5" fill="#ffffff"/>
+
+  <!-- Nose & Smirk -->
+  <ellipse cx="300" cy="292" rx="13" ry="9" fill="#0f172a"/>
+  <path d="M280 308 Q300 322 324 306" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Deerstalker Detective Cap -->
+  <path d="M214 198 Q232 128 300 125 Q368 128 386 198 Z" fill="#a16207" stroke="#0f172a" stroke-width="5"/>
+  <line x1="255" y1="138" x2="238" y2="196" stroke="#713f12" stroke-width="4"/>
+  <line x1="345" y1="138" x2="362" y2="196" stroke="#713f12" stroke-width="4"/>
+  <path d="M192 200 Q300 178 408 200 Q365 215 300 208 Q235 215 192 200 Z" fill="#713f12" stroke="#0f172a" stroke-width="4"/>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="cyberSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090d1f"/>
+      <stop offset="55%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#be185d"/>
+    </linearGradient>
+    <linearGradient id="katanaGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Neon Cyberpunk Sky -->
+  <rect width="600" height="600" fill="url(#cyberSky)"/>
+  <circle cx="300" cy="245" r="155" fill="#ec4899" opacity="0.22"/>
+  <circle cx="300" cy="245" r="115" fill="#f43f5e" opacity="0.25"/>
+
+  <!-- Futuristic City Skyline -->
+  <g fill="#0f172a" stroke="#38bdf8" stroke-width="2">
+    <rect x="20" y="185" width="70" height="300"/>
+    <rect x="98" y="120" width="85" height="365"/>
+    <rect x="415" y="135" width="82" height="350"/>
+    <rect x="505" y="190" width="75" height="295"/>
+  </g>
+  <!-- Neon Skyline Windows -->
+  <g fill="#22d3ee" opacity="0.75">
+    <rect x="35" y="210" width="40" height="8"/><rect x="35" y="232" width="40" height="8"/>
+    <rect x="115" y="150" width="50" height="10"/><rect x="115" y="175" width="50" height="10"/>
+    <rect x="430" y="165" width="50" height="10"/><rect x="430" y="190" width="50" height="10"/>
+  </g>
+  <g fill="#f472b6" opacity="0.8">
+    <rect x="520" y="215" width="45" height="8"/><rect x="520" y="240" width="45" height="8"/>
+    <rect x="115" y="210" width="50" height="10"/><rect x="430" y="225" width="50" height="10"/>
+  </g>
+
+  <!-- Holographic Neon Koi Fish (Top Left) -->
+  <g transform="translate(105 95) rotate(-18)" opacity="0.9">
+    <ellipse cx="0" cy="0" rx="44" ry="18" fill="none" stroke="#22d3ee" stroke-width="4"/>
+    <polygon points="-42,0 -66,-18 -58,0 -66,18" fill="none" stroke="#22d3ee" stroke-width="4"/>
+    <circle cx="22" cy="-4" r="4" fill="#22d3ee"/>
+  </g>
+
+  <!-- Neon Rooftop Floor -->
+  <polygon points="0,475 600,475 600,600 0,600" fill="#090d1f" stroke="#22d3ee" stroke-width="4"/>
+  <line x1="0" y1="525" x2="600" y2="525" stroke="#ec4899" stroke-width="3" opacity="0.7"/>
+  <line x1="0" y1="565" x2="600" y2="565" stroke="#22d3ee" stroke-width="3" opacity="0.5"/>
+
+  <!-- Glowing Cyan Katana Blade Diagonal -->
+  <line x1="110" y1="445" x2="495" y2="110" stroke="#22d3ee" stroke-width="18" stroke-linecap="round" opacity="0.35"/>
+  <line x1="110" y1="445" x2="495" y2="110" stroke="url(#katanaGlow)" stroke-width="9" stroke-linecap="round"/>
+  <rect x="148" y="395" width="22" height="12" transform="rotate(-41 159 401)" fill="#f43f5e" stroke="#0f172a" stroke-width="3"/>
+
+  <!-- Flowing Neon Scarf -->
+  <path d="M355 295 Q440 275 505 320 Q455 345 375 335 Z" fill="#ec4899" stroke="#0f172a" stroke-width="4"/>
+
+  <!-- Cyber Samurai Torso & Jacket -->
+  <path d="M205 320 Q300 295 395 320 L425 530 Q300 555 175 530 Z" fill="url(#jacket)" stroke="#0f172a" stroke-width="5"/>
+  <!-- High Neon Collar -->
+  <path d="M225 320 L248 272 L352 272 L375 320 Z" fill="#1e293b" stroke="#22d3ee" stroke-width="4"/>
+  <!-- Chest Cyber Armor Lines -->
+  <path d="M250 345 L300 385 L350 345" fill="none" stroke="#22d3ee" stroke-width="5"/>
+  <circle cx="300" cy="408" r="14" fill="#ec4899" stroke="#22d3ee" stroke-width="3.5"/>
+
+  <!-- Anime Spiky Hair -->
+  <path d="M210 225 L182 175 L228 182 L220 125 L268 158 L302 105 L335 158 L382 128 L372 182 L418 175 L390 225 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Head & Cyber Visor Mask -->
+  <ellipse cx="300" cy="235" rx="74" ry="76" fill="#fde68a" stroke="#0f172a" stroke-width="5"/>
+  <!-- Lower Face Cyber Mask -->
+  <path d="M234 248 Q300 272 366 248 L352 298 Q300 322 248 298 Z" fill="#1e293b" stroke="#22d3ee" stroke-width="4"/>
+  <line x1="274" y1="276" x2="326" y2="276" stroke="#ec4899" stroke-width="4"/>
+  <!-- Glowing Anime Visor Eyes -->
+  <rect x="234" y="210" width="132" height="36" rx="14" fill="#090d1f" stroke="#22d3ee" stroke-width="4"/>
+  <path d="M252 228 L286 224" stroke="#22d3ee" stroke-width="7" stroke-linecap="round"/>
+  <path d="M348 228 L314 224" stroke="#22d3ee" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Neon Rain Streaks -->
+  <g stroke="#38bdf8" stroke-width="2.5" opacity="0.55" stroke-linecap="round">
+    <line x1="65" y1="45" x2="45" y2="95"/><line x1="215" y1="35" x2="195" y2="85"/>
+    <line x1="420" y1="40" x2="400" y2="90"/><line x1="540" y1="95" x2="520" y2="145"/>
+    <line x1="80" y1="320" x2="60" y2="370"/><line x1="535" y1="365" x2="515" y2="415"/>
+  </g>
+</svg>

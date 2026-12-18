@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puzzle Quest 30 - Play</title>
+  <link rel="stylesheet" href="css/game.css" />
+</head>
+<body>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- Unified Sunburst Atmosphere -->
+  <div class="arena-backdrop" aria-hidden="true">
+    <div class="arena-orb orb-a"></div>
+    <div class="arena-orb orb-b"></div>
+  </div>
+
+  <!-- Top Navigation Header -->
+  <header class="game-header">
+    <div class="container header-bar">
+      <a href="home.html" class="back-btn">&larr; Adventure Road</a>
+
+      <div class="header-title-group">
+        <span class="header-cat-pill" id="levelGridBadge">Easy</span>
+        <span class="header-level-num" id="levelHeading">Level 1</span>
+      </div>
+
+      <div class="header-right">
+        <span class="player-chip" id="gamePlayerChip">🧭 Explorer</span>
+        <div class="level-nav-btns">
+          <a href="home.html" class="nav-lvl-btn" id="prevLevelBtn" title="Previous Level">&lsaquo; Prev</a>
+          <a href="home.html" class="nav-lvl-btn disabled" id="nextLevelBtn" title="Complete this level first">Next &rsaquo;</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Open 3-Column Layout (Zero Heavy Nested Boxes) -->
+  <main class="container game-cockpit">
+    <!-- LEFT COLUMN: Clean Floating Telemetry & Controls -->
+    <section class="hud-panel" aria-label="Mission Controls and Telemetry">
+      <div class="stats-bar">
+        <div class="stat-item">
+          <span class="stat-label">Moves</span>
+          <span class="stat-value" id="movesValue">0 / 40</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Best Case</span>
+          <span class="stat-value accent-gold" id="bestCaseValue">--</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Matched</span>
+          <span class="stat-value" id="matchedValue">0/8</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Time</span>
+          <span class="stat-value time-val" id="timerValue">00:00 / 05:00</span>
+        </div>
+      </div>
+
+      <!-- Live Star & Move Limit Bar -->
+      <div class="limit-meter" aria-label="Star and Move Limit Guide">
+        <div class="limit-meter-top">
+          <span id="liveZoneBadge" class="zone-badge zone-3">3&#9733; Zone</span>
+        </div>
+        <div class="limit-bar-track">
+          <div class="limit-bar-fill" id="limitBarFill"></div>
+        </div>
+      </div>
+
+      <!-- Sound Toggle -->
+      <div class="toggle-group">
+        <button type="button" class="mini-pill sound-pill" id="toggleSoundBtn" aria-pressed="true">Sound On</button>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="button-row">
+        <button type="button" class="btn restart-btn" id="restartBtn">Restart Level</button>
+        <button type="button" class="btn hint-btn" id="hintBtn">Hint (3 left)</button>
+      </div>
+
+      <p class="controls-hint" id="controlsHintText">
+        Click tiles, swipe on mobile, or use <strong>Arrow Keys / WASD</strong>. Solve within <strong>8&times; moves</strong> &amp; time limit!
+      </p>
+    </section>
+
+    <!-- CENTER COLUMN: Clean Floating Puzzle Board -->
+    <section class="arena-center" aria-label="Sliding Puzzle Board">
+      <div class="board-stage">
+        <div class="puzzle-board" id="puzzleBoard" role="grid" aria-label="Image sliding puzzle board"></div>
+
+        <!-- Level Failed Overlay -->
+        <div class="fail-overlay hidden" id="failOverlay" role="alert">
+          <div class="fail-box">
+            <div class="fail-icon">&#10006;</div>
+            <h2 id="failTitle">Level Closed!</h2>
+            <p id="failStatsText">You reached the move or time limit. Try again to unlock the next level.</p>
+            <div class="fail-actions">
+              <button type="button" class="btn restart-btn" id="failRetryBtn">Retry Level</button>
+              <a href="home.html" class="btn hint-btn">Back to Road</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Victory Banner -->
+      <div class="victory-banner hidden" id="victoryBanner" role="status" aria-live="polite">
+        <div class="victory-stars" id="victoryStars">&#9733;&#9733;&#9733;</div>
+        <h2 id="victoryTitle">Level Complete!</h2>
+        <p id="victoryStatsText">Solved in 0 moves and 00:00.</p>
+        <div class="victory-actions">
+          <a href="home.html" class="btn road-btn" id="victoryRoadBtn">View Road Progress</a>
+          <a href="game.html?level=2" class="btn solve-btn" id="victoryNextBtn">Next Level &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT COLUMN: Target Reference & 30-Stage Switcher -->
+    <aside class="side-panel">
+      <div class="reference-panel">
+        <div class="ref-header">
+          <span class="ref-title">Reference Image</span>
+          <span class="ref-difficulty" id="refDifficulty">Easy</span>
+        </div>
+        <div class="ref-image-wrap">
+          <img id="refImage" src="images/level-1.png" alt="Puzzle target reference" />
+        </div>
+        <div class="ref-meta-row">
+          <span>Your Best: <strong id="personalBestValue">--</strong></span>
+          <span>Optimal (1&times;): <strong id="refBestCase">--</strong></span>
+        </div>
+      </div>
+
+      <div class="quick-levels-panel">
+        <div class="quick-header">
+          <h3>All 30 Stages</h3>
+          <span id="unlockedCountBadge">1 / 30 Open</span>
+        </div>
+        <div class="quick-levels-grid" id="quickLevelsGrid"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="js/levels.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
