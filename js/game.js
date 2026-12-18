@@ -47,7 +47,6 @@
 
   const failOverlay = document.getElementById("failOverlay");
   const failTitle = document.getElementById("failTitle");
-  const failStatsText = document.getElementById("failStatsText");
   const failRetryBtn = document.getElementById("failRetryBtn");
 
   const refImg = document.getElementById("refImage");
@@ -875,25 +874,6 @@
 
     if (failTitle) {
       failTitle.textContent = reason === "time" ? "Time's Up!" : "Move Limit Reached!";
-    }
-    if (failStatsText) {
-      if (reason === "time") {
-        failStatsText.textContent =
-          "You hit the " +
-          utils.formatTime(timeLimitSeconds) +
-          " time limit on Level " +
-          currentLevel.id +
-          ". Retry to unlock the next level!";
-      } else {
-        failStatsText.textContent =
-          "You hit the 8\u00D7 limit of " +
-          maxMoveLimit +
-          " moves (Best case: " +
-          bestCaseMoves +
-          "). Retry to clear Level " +
-          currentLevel.id +
-          "!";
-      }
     }
     if (failOverlay) failOverlay.classList.remove("hidden");
   }

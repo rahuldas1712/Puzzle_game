@@ -90,17 +90,19 @@
     return {
       bestCase: b,
       threeStarMax: 3 * b,
-      twoStarMax: 6 * b,
+      twoStarMax: 5 * b,
+      oneStarMax: 7 * b,
       maxLimit: 8 * b
     };
   }
 
   function computeStars(moves, bestCase) {
-    const { threeStarMax, twoStarMax, maxLimit } = getStarThresholds(bestCase);
+    const { threeStarMax, twoStarMax, oneStarMax, maxLimit } = getStarThresholds(bestCase);
     if (moves > maxLimit) return 0;
     if (moves <= threeStarMax) return 3;
     if (moves <= twoStarMax) return 2;
-    return 1;
+    if (moves <= oneStarMax) return 1;
+    return 0;
   }
 
   const PuzzleProfile = {

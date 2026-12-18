@@ -520,13 +520,7 @@ body {
 .fail-box h2 {
   font-size: 22px;
   color: #fb7185;
-  margin-bottom: 6px;
-}
-
-.fail-box p {
-  font-size: 13.5px;
-  color: #cbd5e1;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
 }
 
 .fail-actions {
